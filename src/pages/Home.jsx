@@ -7,7 +7,7 @@ const Home = () => (
       <img src={gondar} alt={personalInfo.name} className="gondar-img" />
       <h1>My Name Is {personalInfo.name} </h1>
       <h3>{personalInfo.education}</h3>
-      <img src="/q.jpg" alt="Habtamu" style={{ width: '200px' }} />
+       <img src="/personal_portfolio_Habtamu/q.jpg" alt="Profile" style={{ width: '400px', borderRadius: '100px' }} />
       
       <p>{personalInfo.bio}</p>
       <a href={personalInfo.cvLink} download className="btn">Download My CV</a>
