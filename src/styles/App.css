@@ -1,0 +1,243 @@
+:root { --primary: #0c2aea; --secondary: #27ef09; }
+body { font-family: 'Segoe UI', Tahoma, ሃብታሙ, Verdana, sans-serif; margin: 0; }
+.navbar { display: flex; justify-content: space-between; background: var(--primary); padding: 1rem 5%; color: white; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; }
+.hero-section { text-align: center; padding: 50px 20px; }
+.gondar-img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 30px solid var(--secondary); }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
+.card { border: 1px solid #ddd; padding: 20px; border-radius: 10px; transition: 0.3s; }
+.card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.btn { display: inline-block; background: var(--secondary); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; margin-top: 20px; }
+.contact-container {
+  padding: 50px 10%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.contact-info h3 {
+  color: #0cf104;
+  margin-bottom: 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  color: white;
+  background: #0636d2;
+  border: 1px solid #2705e7;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.social-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: #1e04e0;
+  font-weight: bold;
+  border: 1px solid #2c3e50;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #2c3e50;
+  color: white;
+}
+
+/* ለስልክ (Mobile) ዲዛይን እንዲስተካከል */
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+}
+/* about css */
+.about-container {
+  padding: 60px 10%;
+  line-height: 1.6;
+}
+
+.about-hero h1 {
+  color: #0609e6;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #0212e7;
+  display: inline-block;
+}
+
+.about-text {
+  font-size: 1.2rem;
+  background: #06f41a;
+  color: #000000;
+  margin-bottom: 40px;
+}
+
+.university-section h3, .skills-section h3 {
+  margin-top: 30px;
+  color: #01d231;
+}
+
+.edu-card {
+  background: #06e820;
+  padding: 20px;
+  border-left: 5px solid #e43105;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.skill-badge {
+  background: #3498db;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+/*about link skills css */
+.link-badge {
+  text-decoration: none; /* መስመሩን ለማጥፋት */
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.link-badge:hover {
+  background-color: #08d72a; /* ማውሱ ሲያርፍበት ቀለሙ እንዲቀየር */
+  transform: translateY(-3px); /* ትንሽ ከፍ እንዲል */
+  box-shadow: 0 4px 8px rgba(17, 40, 245, 0.2);
+}
+/* footer css */
+.footer {
+  background: #06f41a;
+  color: rgb(5, 4, 4);
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+.footer {
+  background: rgb(3, 206, 64);
+  padding: 40px 10%;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+  margin-top: auto; /* ገጹ አጭር ቢሆንም footer ታች እንዲቆይ ይረዳል */
+}
+
+.footer-content p {
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+/* ቪዲወ ስታይል አቀማመጥ*/
+.custom-video {
+  width: 30%;
+  height: 0%;
+  max-width: 850px;       /* በጣም እንዳይሰፋ */
+  border-radius: 20px;   /* ማዕዘኑ እንዲታጠፍ */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); /* የሚያምር ጥላ */
+  border: 4px solid white; /* ነጭ ፍሬም */
+  transition: transform 0.3s ease; /* ማውሱ ሲያርፍበት እንዲንቀሳቀስ */
+  display: block;
+  margin: 0 auto;        /* መሃል ላይ እንዲሆን */
+}
+
+.custom-video:hover {
+  transform: scale(1.02); /* ማውሱ ሲያርፍበት ትንሽ ጎላ እንዲል */
+  border-color: var(--primary); /* ቀለሙ ወደ ሰማያዊ እንዲቀየር */
+}
+/* social media links in contact */
+.contact-content {
+  display:inline-flex;
+  gap: 20rem;
+  flex-wrap:initial;
+}
+
+.social-links a {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.social-links a:hover {
+  color: #007bff; /* ሲነካ ሰማያዊ እንዲሆን */
+}
+
+/* Font Awesome CDN  email, location and phone numbers icons */
+
+.contact-info p i {
+  margin-right: 10px;
+  color: #007bff; /* የአይኮኖቹ ከለር ሰማያዊ እንዲሆን */
+  width: 20px;
+  text-align: center;
+}
+/* የፖፕአፑ ዳራ */
+.image-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8); /* ጥቁር ግልጽ ዳራ */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  cursor: zoom-out;
+}
+
+/* የምስሉ መቀመጫ */
+.popup-content {
+  position: relative;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+.popup-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  cursor: default;
+}
+
+/* መዝጊያ ምልክት (X) */
+.close-btn {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
